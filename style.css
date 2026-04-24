@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000000; 
+    color: #b0b0b0; 
+    line-height: 1.6;
+}
+
+.header {
+    background: #000000; 
+    color: #ff8c00; 
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #ff8c00;
+}
+
+
+.nav_link {
+    color: #b0b0b0; 
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav_link:hover {
+   
+    background-color: #1a1a1a; 
+    color: #ff8c00;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+
+.secao {
+    background: #0a0a0a; 
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #1a1a1a;
+    box-shadow: 0 4px 10px rgba(255, 140, 0, 0.1); 
+}
+
+
+.card {
+    margin-top: 15px;
+    padding: 15px;
+    border-left: 6px solid #ff8c00; 
+    background: #111111; 
+    border-radius: 8px;
+}
+
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 12px;
+    background: #ff8c00; 
+    color: #000000; 
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card a:hover {
+   
+    background: #333333; 
+    color: #ff8c00;
+}
+
+
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.grid-galeria img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #1a1a1a;
+    transition: transform 0.3s ease;
+}
+
+.grid-galeria img:hover {
+    transform: scale(1.05);
+    border-color: #ff8c00;
+}
+
+.footer {
+    background: #000000; 
+    color: #b0b0b0; 
+    text-align: center;
+    padding: 15px;
+    border-top: 2px solid #ff8c00;
+    margin-top: 20px;
+}
+
+
+
+.contato-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center; 
+    min-height: 80vh; 
+    text-align: center;
+}
+
+.contato-container h1 {
+    color: #ff8c00; 
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+}
+
+
+.contato-info {
+    list-style: none;
+    padding: 0;
+}
+
+.contato-info li {
+    margin: 15px 0;
+    font-size: 1.2rem;
+    color: #b0b0b0; 
+}
+
+.contato-info a {
+    color: #b0b0b0;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contato-info a:hover {
+    color: #ff8c00; 
+}
+
+
+.btn-voltar {
+    margin-top: 30px;
+    padding: 10px 20px;
+    border: 1px solid #ff8c00;
+    border-radius: 5px;
+    color: #ff8c00;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-voltar:hover {
+    background: #1a1a1a;
+}
